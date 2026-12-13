@@ -61,7 +61,7 @@ jobs:
           # renovate: datasource=docker depName=hashicorp/vault
           - hashicorp/vault:2.2.2
           # renovate: datasource=docker depName=openbao/openbao
-          - openbao/openbao:2.7.2
+          - openbao/openbao:2.7.3
     name: integration (${{ matrix.image }})
     steps:
       - uses: actions/checkout@v7.0.1

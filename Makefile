@@ -3,7 +3,7 @@ BINARY_NAME = kibotos
 CHECKSUM_FILE = checksum.sha256
 SIGNATURE_KEYFILE = ~/.signify/github.sec
 # renovate: datasource=docker depName=openbao/openbao
-VAULT_IMAGE ?= openbao/openbao:2.7.2
+VAULT_IMAGE ?= openbao/openbao:2.7.3
 
 # Reproducible builds: pin the compiler to the toolchain declared in go.mod, strip
 # local paths and VCS metadata, and clear the build ID so identical sources yield
