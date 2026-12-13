@@ -1,6 +1,6 @@
 # Keep in sync with the toolchain in go.mod, otherwise the build downloads that toolchain.
 # The build stage runs on the build host and cross-compiles, so no emulation is needed.
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS build
 
 ARG VERSION=dev
 ARG COMMIT_HASH=unknown
